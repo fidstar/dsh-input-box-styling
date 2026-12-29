@@ -1,0 +1,7 @@
+node_modules/
+.dsh-verify/
+tools/artifacts/
+*.tgz
+*.log
+.DS_Store
+Thumbs.db

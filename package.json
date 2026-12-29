@@ -1,0 +1,36 @@
+{
+  "name": "dsh-input-box-styling",
+  "version": "0.1.0",
+  "description": "为 DSH 新对话输入框加入积雪、滚雪球、雪堆与雪人互动，并将工作区/模式选择移到输入框下方。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "docs/preview.png"
+  ],
+  "scripts": {
+    "test": "node --test test/client.test.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
